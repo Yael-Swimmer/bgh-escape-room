@@ -309,6 +309,12 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.4vw,54px);lin
 .closing .big-quote{color:var(--ink);font-size:clamp(34px,5vw,64px);max-width:16ch;margin:18px auto 22px}
 .closing .big-quote span{color:var(--rust)}
 .closing p{color:var(--ink-2);max-width:52ch;margin:0 auto 34px;font-size:18px}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:24px}
+.ref{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--rust);padding:22px 24px}
+.ref h4{font-family:var(--serif);font-size:24px;margin:0 0 4px}
+.ref .mono{display:block;color:var(--muted);font-size:12px;margin-bottom:14px}
+.ref a{font-family:var(--mono);font-size:17px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rust);display:inline-block}
+@media (max-width:640px){.ref-grid{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer .copy{flex-basis:100%;margin:10px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;line-height:1.6}
@@ -707,10 +713,29 @@ footer .copy{flex-basis:100%;margin:10px 0 0;padding-top:12px;border-top:1px das
 
 <hr class="rule">
 
+<!-- ============ REFERENCES ============ -->
+<section id="refs" class="refs">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">05 / ממליצים</div>
+      <div>
+        <h2>ממליצים</h2>
+        <p>חברות צוות "מקור ראשון"</p>
+      </div>
+    </div>
+    <div class="ref-grid rv">
+      <div class="ref"><h4>יעל פרוינד-אברהם</h4><span class="mono">מקור ראשון</span><a class="ltr" href="tel:+972507500314">050-750-0314</a></div>
+      <div class="ref"><h4>בת שבע צור</h4><span class="mono">מקור ראשון</span><a class="ltr" href="tel:+972523865735">052-386-5735</a></div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
 <!-- ============ CLOSING ============ -->
 <section class="closing">
   <div class="wrap rv">
-    <span class="mono" style="color:var(--rust)">05 / סיכום</span>
+    <span class="mono" style="color:var(--rust)">06 / סיכום</span>
     <p class="big-quote">חזון, מדע<br><span>וחברת מופת</span></p>
     <p>ערכה אחת, שולחן אחד וכיתה שלמה שעובדת יחד, מהמילה הראשונה ועד המנעול האחרון.</p>
     <div class="btns center">
