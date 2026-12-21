@@ -88,6 +88,15 @@ figcaption .mono{color:var(--rust)}
 .stamp{position:absolute;left:-26px;bottom:44px;width:118px;height:118px;border-radius:50%;border:1.5px solid var(--rust);color:var(--rust);display:grid;place-items:center;text-align:center;transform:rotate(-12deg);background:rgba(242,235,221,.9);font-family:var(--mono);font-size:10px;letter-spacing:.1em;line-height:1.4}
 .stamp b{font-family:var(--serif);font-size:20px;letter-spacing:0;display:block}
 
+/* waving Ben-Gurion (8-frame sprite) */
+.hero-side{position:relative;padding-top:168px}
+.bgw{position:absolute;top:0;right:9%;z-index:3;display:flex;align-items:flex-start;gap:6px;animation:bgwIn .9s .3s cubic-bezier(.2,.8,.2,1) both}
+.bgw-sprite{width:157px;height:190px;flex:none;background:url(images/bg-wave.webp) 0 0/1256px 190px no-repeat;animation:bgwWave 1.5s steps(8) infinite;filter:drop-shadow(0 6px 6px rgba(22,35,58,.18))}
+.bgw-bubble{margin-top:18px;position:relative;background:var(--card);border:1.5px solid var(--ink);padding:9px 14px;font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.25;white-space:nowrap;box-shadow:3px 3px 0 var(--ink)}
+.bgw-bubble::before{content:"";position:absolute;right:-9px;top:22px;width:14px;height:14px;background:var(--card);border-right:1.5px solid var(--ink);border-top:1.5px solid var(--ink);transform:rotate(45deg)}
+@keyframes bgwWave{to{background-position:-1256px 0}}
+@keyframes bgwIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
 /* ---------- section scaffolding ---------- */
 section{padding:96px 0;position:relative}
 .sec-head{display:grid;grid-template-columns:140px 1fr;gap:28px;align-items:start;margin-bottom:52px}
@@ -314,6 +323,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .stamp{width:92px;height:92px;left:-6px;bottom:30px;font-size:9px}
   .stamp b{font-size:16px}
   .topbar .coords{display:none}
+  .hero-side{padding-top:136px}
+  .bgw{right:4%}
+  .bgw-sprite{width:124px;height:150px;background-size:992px 150px;animation-name:bgwWaveS}
+  .bgw-bubble{font-size:15px;margin-top:10px}
+  @keyframes bgwWaveS{to{background-position:-992px 0}}
   .hero-stats{display:grid;grid-template-columns:repeat(4,1fr)}
   .stat{padding:12px 8px 12px 0;margin:0;min-width:0}
   .stat b{font-size:28px}
@@ -322,6 +336,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}
   .rv{opacity:1;transform:none}
+  .bgw-sprite{background-position:-471px 0}
 }
 </style>
 </head>
@@ -365,6 +380,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <div class="stat"><b>1</b><span>ערכה ניידת</span></div>
       </div>
     </div>
+    <div class="hero-side">
+    <div class="bgw" role="img" aria-label="דמות מאוירת של דוד בן-גוריון מנופפת לשלום">
+      <div class="bgw-sprite"></div>
+      <div class="bgw-bubble">שלום! מוכנים<br>למשימה בנגב?</div>
+    </div>
     <figure class="figure rv">
       <div class="frame"><span class="crop"></span>
         <img src="images/letter.jpg" alt="מכתב משדה בוקר בחתימת ד. בן-גוריון, מוקף כרטיסיות מילים, מצפן, זכוכית מגדלת ומנעול, על מפת שולחן משובצת כחול-לבן" width="1152" height="864">
@@ -372,6 +392,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <figcaption><span class="mono">איור 01</span><span>המכתב הפותח וכרטיסיות המילים</span></figcaption>
       <div class="stamp" aria-hidden="true"><div>שדה בוקר<b>ערכה<br>ניידת</b>· 2026 ·</div></div>
     </figure>
+    </div>
   </div>
 </section>
 
