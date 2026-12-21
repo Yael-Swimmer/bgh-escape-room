@@ -68,6 +68,15 @@ h1 .accent{color:var(--rust)}
 .bg-quote{margin:0 0 20px;padding:4px 16px 4px 0;border-inline-start:3px solid var(--rust);max-width:52ch}
 .bg-quote q{font-family:var(--serif);font-size:19px;line-height:1.55;font-weight:500;color:var(--ink);quotes:"\0022" "\0022"}
 .bg-quote cite{display:block;font-style:normal;margin-top:6px;color:var(--muted);font-size:12px}
+.quote-h{font-size:clamp(28px,3.2vw,42px);line-height:1.25;max-width:28ch}
+.stage-quote{margin:0 0 18px}
+.stage-quote q{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(23px,2.3vw,30px);line-height:1.3;color:var(--ink);quotes:"\0022" "\0022"}
+.stage-quote cite{display:block;font-style:normal;margin-top:8px;color:var(--rust);font-size:12px}
+.stage-title{margin:0 0 18px;padding:4px 16px 4px 0;border-inline-start:3px solid var(--rust);font-family:var(--serif);font-size:20px;font-weight:500;color:var(--ink-2)}
+.price-text{max-width:64ch;font-size:18px;line-height:1.75;color:var(--ink-2);margin:0 0 28px}
+.price-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border-top:2px solid var(--rust);padding-top:22px;max-width:64ch}
+.price-line b{font-family:var(--serif);font-size:clamp(24px,2.4vw,30px);font-weight:700;color:var(--ink)}
+.price-line .pdf-btn{margin:0}
 .epigraph cite{display:block;font-style:normal;margin-top:6px;color:var(--muted)}
 .hero-stats{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stat{padding:14px 22px 14px 0;margin-inline-end:22px;border-inline-end:1px solid var(--line);min-width:96px}
@@ -494,7 +503,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="sec-head rv">
       <div class="sec-num">03 / מהלך המשחק</div>
       <div>
-        <h2>צעד אחר צעד, במעלה הסולם</h2>
+        <h2 class="quote-h">"הפסגות שאליהן טיפס המדע בימינו הן רק שלבים בסולם הניצב על הארץ, אך ראשו מגיע לשמיים."</h2>
         <p>התוכנית תהיה בנויה בשלבים, כאשר סיפור המסגרת נשען על אמרתו של דוד בן גוריון. כל חלק בערכה יוביל את הקבוצה לשלב הבא בסולם, עד להשלמת המשימה כולה.</p>
       </div>
     </div>
@@ -519,8 +528,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           </figure>
           <div class="rv">
             <div class="kicker"><span class="n word">פתיחה</span><span class="mono">מכתב במעטפה</span></div>
-            <h3>מילה אחת לכל משתתף</h3>
-            <blockquote class="bg-quote"><q>הפסגות שאליהן טיפס המדע בימינו הן רק שלבים בסולם הניצב על הארץ, אך ראשו מגיע לשמיים.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <blockquote class="stage-quote"><q>הפסגות שאליהן טיפס המדע בימינו הן רק שלבים בסולם הניצב על הארץ, אך ראשו מגיע לשמיים.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <h4 class="stage-title">מילה אחת לכל משתתף</h4>
             <p>הקבוצה מקבלת מכתב ובו מסר מדוד בן-גוריון. לצד המכתב יש <strong>30 כרטיסיות</strong>, ועל כל אחת מהן מילה אחת. כל משתתף מקבל כרטיסייה אחת.</p>
             <p>במכתב משולבים ציטוטים שונים של בן-גוריון, והמשתתפים צריכים להבין שהמילה שקיבלו היא חלק מאחד הציטוטים. אחרי שיזהו זאת, עליהם למצוא את ארבעת חברי הקבוצה הנוספים שמחזיקים מילים מאותו ציטוט, ולחבר יחד את המשפט.</p>
             <div class="widget" id="cardsWidget">
@@ -543,8 +552,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           </figure>
           <div class="rv">
             <div class="kicker"><span class="n">1</span><span class="mono">שלב 1<br>ספר מתכונים</span></div>
-            <h3>ממים מלוחים למים מתוקים</h3>
-            <blockquote class="bg-quote"><q>אם ישראל תצליח להתפיל מי־הים – תביא ברכה גדולה לכל המין האנושי, והדבר לא ייבצר מהמדע הישראלי.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <blockquote class="stage-quote"><q>אם ישראל תצליח להתפיל מי־הים – תביא ברכה גדולה לכל המין האנושי, והדבר לא ייבצר מהמדע הישראלי.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <h4 class="stage-title">ממים מלוחים למים מתוקים</h4>
             <p>השלב מבוסס על חזונו של בן-גוריון בנושא <strong>התפלת מים מלוחים</strong> והפיכתם למים מתוקים.</p>
             <p>הקבוצות מקבלות ספר מתכונים שבו חסרות כמויות המים, הסוכר והמלח. לצד המתכונים מופיעים נוסחאות ורמזים שעוזרים להשלים את הכמויות. פתרון החידה מוביל לשלושה מספרים, שמשמשים מפתח לחידה הבאה.</p>
             <div class="widget">
@@ -571,8 +580,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           </figure>
           <div class="rv">
             <div class="kicker"><span class="n">2</span><span class="mono">שלב 2<br>שעון שמש</span></div>
-            <h3>הפנס הוא השמש</h3>
-            <blockquote class="bg-quote"><q>על אנשי המדע והטכנולוגים לגלות המכשירים היעילים אשר יספגו, ולו מעט מן המעט, מאנרגיה אדירה זו ויפעילו אותה לצרכים הגדלים ומרובים של משקנו המסועף.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <blockquote class="stage-quote"><q>על אנשי המדע והטכנולוגים לגלות המכשירים היעילים אשר יספגו, ולו מעט מן המעט, מאנרגיה אדירה זו ויפעילו אותה לצרכים הגדלים ומרובים של משקנו המסועף.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <h4 class="stage-title">הפנס הוא השמש</h4>
             <p>אחרי שקיבלו שלושה מספרים, הקבוצות צריכות להבין שהם מייצגים <strong>שעות</strong>, ושלפניהן שעון שמש.</p>
             <p>לצורך המשימה הקבוצות מקבלות פנס ואלמנט שהודפס במדפסת תלת־ממד. הפנס משמש תחליף לשמש: המשתתפים מאירים בו וממקמים אותו בשעה המתאימה על פני המשטח. הצורה שמטיל הצל של האלמנט היא הרמז לחידה הבאה.</p>
             <div class="widget">
@@ -652,8 +661,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           </div>
           <div class="rv">
             <div class="kicker"><span class="n">4</span><span class="mono">חידת סיום<br>חול</span></div>
-            <h3>שעון חול בדמות מנהיג</h3>
-            <blockquote class="bg-quote"><q>נמצאו מחצבי גבס, שיש ושחם, מרבצי חול־זכוכית מן המובחר, אבן ביטומן, קאוֹלין ועוד. אבל אין לומר עדיין כי נחשפו כל האוצרות הספונים בחיק המדבר הגדול ובמעבה אדמתו.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <blockquote class="stage-quote"><q>נמצאו מחצבי גבס, שיש ושחם, מרבצי חול־זכוכית מן המובחר, אבן ביטומן, קאוֹלין ועוד. אבל אין לומר עדיין כי נחשפו כל האוצרות הספונים בחיק המדבר הגדול ובמעבה אדמתו.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <h4 class="stage-title">שעון חול בדמות מנהיג</h4>
             <p>הקבוצות מקבלות <strong>דמות קטנה של דוד בן-גוריון</strong>. בעזרת הרמז "חול" מהחידה הקודמת, הן צריכות להבין שמדובר למעשה בשעון חול, ושעליהן להפוך את הדמות על ראשה.</p>
             <p>רק אחרי שהופכים את הדמות, נחשף המספר שמוביל לשלב האחרון במשימה.</p>
             <div class="final-banner">
@@ -683,48 +692,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="sec-num">04 / הצעת מחיר</div>
       <div>
         <h2>הצעת מחיר</h2>
-        <p>ערכת "חזון, מדע וחברת מופת". ההיקף: 6 סטים זהים. בכל סט 6 ערכות קבוצתיות, ערכת פתיחה ותיבת סיום, ל־180 תלמידים בו־זמנית.</p>
-      </div>
-    </div>
-
-    <div class="quote-grid">
-      <div class="price-table rv" role="table" aria-label="פירוט הצעת המחיר">
-        <div class="pt-head" role="row"><span role="columnheader">סעיף</span><span role="columnheader">ש״ח</span></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">01</i>פיתוח תוכן ומשחק, כולל ייעוץ מדעי</span><b role="cell">20,000</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">02</i>עיצוב גרפי</span><b role="cell">9,000</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">03</i>אב־טיפוס, בדיקות ותיקונים</span><b role="cell">5,000</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">04</i>ייצור 6 סטים מלאים</span><b role="cell">34,000</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">05</i>מארזי נשיאה וחלפים</span><b role="cell">5,500</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">06</i>מדריך למנחה, מפרט טכני וקובצי מקור</span><b role="cell">4,500</b></div>
-        <div class="pt-row" role="row"><span role="cell"><i class="mono">07</i>הדרכת מדריכים בשדה בוקר וניהול פרויקט</span><b role="cell">6,746</b></div>
-        <div class="pt-sub" role="row"><span role="cell">סה״כ לפני מע״מ</span><b role="cell">84,746</b></div>
-        <div class="pt-sub" role="row"><span role="cell">מע״מ 18%</span><b role="cell">15,254</b></div>
-        <div class="pt-total" role="row"><span role="cell">סה״כ כולל מע״מ</span><b role="cell"><small>₪</small>100,000</b></div>
-      </div>
-
-      <aside class="terms rv">
-        <div class="term">
-          <span class="mono">אספקה</span>
-          <p>תוך <strong>3 חודשים</strong> מחתימת החוזה.</p>
-        </div>
-        <div class="term">
-          <span class="mono">כלול</span>
-          <p>העברת זכויות וקובצי מקור למכון, ושני סבבי תיקונים.</p>
-        </div>
-        <div class="term">
-          <span class="mono">תנאי תשלום מוצעים</span>
-          <div class="paybar" aria-hidden="true"><i style="flex:30">30%</i><i style="flex:30">30%</i><i style="flex:40">40%</i></div>
-          <ul class="paylist">
-            <li><b>30%</b> בחתימה</li>
-            <li><b>30%</b> באישור האב־טיפוס</li>
-            <li><b>40%</b> במסירה</li>
-          </ul>
-        </div>
-        <a class="btn pdf-btn" href="quote.pdf?v=5" download="הצעת-מחיר-האתגר-המדעי-של-בן-גוריון.pdf">
+        <p class="price-text">החל מהרעיון הראשוני ועד לערכה המוגמרת: פיתוח הקונספט ותוכן המשחק, יצירת החידות והאתגרים, כתיבה ועריכה, עיצוב גרפי של כלל מרכיבי הערכה והפיכתם לתוצר פיזי שלם. התהליך כולל את כל שלבי העבודה – מהחשיבה והיצירה, דרך העיצוב וההכנה לייצור, ועד להפקה והרכבת הערכה המוכנה לשימוש.</p>
+        <div class="price-line">
+          <b>100,000 ש״ח כולל מע״מ</b>
+          <a class="btn pdf-btn" href="quote.pdf?v=6" download="הצעת-מחיר-האתגר-המדעי-של-בן-גוריון.pdf">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2v10m0 0 4-4m-4 4L5 8M3 15h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           להורדת הצעת המחיר (PDF)
         </a>
-      </aside>
+        </div>
+      </div>
     </div>
   </div>
 </section>
