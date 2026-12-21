@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>הצעת מחיר · מעבדת החזון</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--paper:#F7F2E8;--ink:#16233A;--ink2:#44506A;--muted:#7A7F8C;--line:rgba(22,35,58,.16);--rust:#C35A2B;--blue:#2D58A6;--sand:#C9A26A}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"IBM Plex Sans Hebrew",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:16mm 17mm 14mm;background:var(--paper);position:relative;overflow:hidden;
+  background-image:linear-gradient(rgba(22,35,58,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(22,35,58,.05) 1px,transparent 1px);background-size:7mm 7mm;display:flex;flex-direction:column}
+.mono{font-family:"IBM Plex Mono","IBM Plex Sans Hebrew",monospace;font-size:8.5pt;letter-spacing:.03em}
+header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1.5pt solid var(--ink);padding-bottom:6mm}
+.brand{display:flex;gap:3mm;align-items:center;font-weight:600;font-size:11pt}
+.meta{text-align:left;color:var(--ink2);line-height:1.7}
+.meta .mono{display:block}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:34pt;line-height:1;margin:8mm 0 3mm}
+h1 span{color:var(--rust)}
+.sub{font-size:11pt;color:var(--ink2);margin:0 0 3mm;line-height:1.6;max-width:150mm}
+.parties{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin:5mm 0 7mm}
+.parties div{border-top:1pt solid var(--line);padding-top:2.5mm;font-size:10.5pt;line-height:1.55}
+.parties .mono{color:var(--rust);display:block;margin-bottom:1mm}
+table{width:100%;border-collapse:collapse;background:#FBF7EF;border:1pt solid var(--ink);font-size:10.5pt}
+th{background:#E9DFCB;text-align:right;font-family:"IBM Plex Mono","IBM Plex Sans Hebrew",monospace;font-weight:500;font-size:8.5pt;color:var(--ink2);padding:2.6mm 5mm}
+th:last-child,td:last-child{text-align:left}
+td{padding:2.4mm 5mm;border-top:.6pt solid var(--line)}
+td:first-child i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:8pt;color:var(--muted);margin-left:4mm}
+td.n{font-family:"IBM Plex Mono",monospace;direction:ltr;white-space:nowrap}
+tr.sub td{background:rgba(233,223,203,.5);color:var(--ink2)}
+tr.sub.first td{border-top:1pt solid var(--ink)}
+tr.total td{border:none;background:var(--ink);color:#F2EBDD;padding:4.5mm 5mm;font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:15pt}
+tr.total td.n{font-family:"Frank Ruhl Libre",serif;font-size:22pt;color:var(--sand)}
+.terms{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:6mm;margin-top:8mm}
+.terms div{border-top:1.5pt solid var(--rust);padding-top:2.5mm;font-size:10pt;line-height:1.55}
+.terms .mono{color:var(--rust);display:block;margin-bottom:1mm}
+.bar{display:flex;gap:1mm;height:6mm;margin:2mm 0 1.5mm}
+.bar i{display:grid;place-items:center;font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:7.5pt;color:#F2EBDD;background:var(--ink)}
+.bar i:nth-child(2){background:var(--blue)}.bar i:nth-child(3){background:var(--rust)}
+.sign{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:14mm;padding-top:6mm}
+.sign div{border-top:.8pt solid var(--ink);padding-top:2mm;font-size:9pt;color:var(--ink2)}
+footer{margin-top:7mm;display:flex;justify-content:space-between;color:var(--muted);border-top:.6pt solid var(--line);padding-top:3mm}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand">
+      <svg width="22" height="22" viewBox="0 0 26 26" fill="none"><path d="M9 2h8M10 2v8.5L3.6 21.2A2.5 2.5 0 0 0 5.8 25h14.4a2.5 2.5 0 0 0 2.2-3.8L16 10.5V2" stroke="#16233A" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 18h14l1.6 3.2a1.6 1.6 0 0 1-1.4 2.3H5.8a1.6 1.6 0 0 1-1.4-2.3Z" fill="#C35A2B"/></svg>
+      מעבדת החזון · חדר בריחה נייד
+    </div>
+    <div class="meta"><span class="mono">תאריך: 21.12.2026</span><span class="mono">30.85°N · 34.78°E</span></div>
+  </header>
+
+  <h1>הצעת <span>מחיר</span></h1>
+  <p class="sub">ערכת „חזון, מדע וחברת מופת”. ההיקף: 6 סטים זהים. בכל סט 6 ערכות קבוצתיות, ערכת פתיחה ותיבת סיום, ל־180 תלמידים בו־זמנית.</p>
+
+  <div class="parties">
+    <div><span class="mono">לכבוד</span>המכון למורשת בן-גוריון<br>מענה לקול קורא: משחק חינוכי-חווייתי בסגנון חדר בריחה נייד</div>
+    <div><span class="mono">מגישים</span>יעל שוימר ורועי<br>עיצוב והפקה</div>
+  </div>
+
+  <table>
+    <thead><tr><th>סעיף</th><th>ש״ח</th></tr></thead>
+    <tbody>
+      <tr><td><i>01</i>פיתוח תוכן ומשחק, כולל ייעוץ מדעי</td><td class="n">20,000</td></tr>
+      <tr><td><i>02</i>עיצוב גרפי</td><td class="n">9,000</td></tr>
+      <tr><td><i>03</i>אב־טיפוס, בדיקות ותיקונים</td><td class="n">5,000</td></tr>
+      <tr><td><i>04</i>ייצור 6 סטים מלאים</td><td class="n">34,000</td></tr>
+      <tr><td><i>05</i>מארזי נשיאה וחלפים</td><td class="n">5,500</td></tr>
+      <tr><td><i>06</i>מדריך למנחה, מפרט טכני וקובצי מקור</td><td class="n">4,500</td></tr>
+      <tr><td><i>07</i>הדרכת מדריכים בשדה בוקר וניהול פרויקט</td><td class="n">6,746</td></tr>
+      <tr class="sub first"><td>סה״כ לפני מע״מ</td><td class="n">84,746</td></tr>
+      <tr class="sub"><td>מע״מ 18%</td><td class="n">15,254</td></tr>
+      <tr class="total"><td>סה״כ כולל מע״מ</td><td class="n">₪100,000</td></tr>
+    </tbody>
+  </table>
+
+  <div class="terms">
+    <div><span class="mono">אספקה</span>תוך 3 חודשים מחתימת החוזה.</div>
+    <div><span class="mono">כלול</span>העברת זכויות וקובצי מקור למכון, ושני סבבי תיקונים.</div>
+    <div><span class="mono">תנאי תשלום מוצעים</span>
+      <div class="bar"><i style="flex:30">30%</i><i style="flex:30">30%</i><i style="flex:40">40%</i></div>
+      30% בחתימה · 30% באישור האב־טיפוס · 40% במסירה
+    </div>
+  </div>
+
+  <div class="sign">
+    <div>חתימת המגישים</div>
+    <div>תאריך</div>
+  </div>
+  <footer><span class="mono">הוגש לקול הקורא של המכון למורשת בן-גוריון</span><span class="mono">yael-swimmer.github.io/bgh-escape-room</span></footer>
+</div>
+</body>
+</html>
