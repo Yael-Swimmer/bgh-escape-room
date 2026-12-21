@@ -64,7 +64,10 @@ h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,5.4vw,74px);lin
 h1 .accent{color:var(--rust)}
 .lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink-2);max-width:46ch;margin:0 0 32px}
 .epigraph{border-inline-start:3px solid var(--rust);padding:6px 18px 6px 0;margin:0;max-width:44ch}
-.epigraph q{font-family:var(--serif);font-size:22px;line-height:1.45;font-weight:500;quotes:"„" "”"}
+.epigraph q{font-family:var(--serif);font-size:22px;line-height:1.45;font-weight:500;quotes:"\0022" "\0022"}
+.bg-quote{margin:0 0 20px;padding:4px 16px 4px 0;border-inline-start:3px solid var(--rust);max-width:52ch}
+.bg-quote q{font-family:var(--serif);font-size:19px;line-height:1.55;font-weight:500;color:var(--ink);quotes:"\0022" "\0022"}
+.bg-quote cite{display:block;font-style:normal;margin-top:6px;color:var(--muted);font-size:12px}
 .epigraph cite{display:block;font-style:normal;margin-top:6px;color:var(--muted)}
 .hero-stats{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stat{padding:14px 22px 14px 0;margin-inline-end:22px;border-inline-end:1px solid var(--line);min-width:96px}
@@ -371,7 +374,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <a href="#team">מי אנחנו</a>
       <a href="#frame">סיפור המסגרת</a>
       <a href="#stages">מהלך המשחק</a>
-      <a href="#portfolio">תיק עבודות</a>
       <a href="#quote">הצעת מחיר</a>
     </nav>
     <span class="mono coords ltr">30.85°N · 34.78°E — SDE BOKER</span>
@@ -399,9 +401,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     </div>
     <figure class="figure rv">
       <div class="frame"><span class="crop"></span>
-        <img src="images/letter.jpg" alt="מכתב משדה בוקר בחתימת ד. בן-גוריון, מוקף כרטיסיות מילים, מצפן, זכוכית מגדלת ומנעול, על מפת שולחן משובצת כחול-לבן" width="1152" height="864">
+        <img src="images/suitcase.jpg" alt="מזוודת ערכת משימה – שדה בוקר: מכתב פתיחה, מבחנות צבעים, דמות בן-גוריון, מפה, משקפת, פנס, מנעול וכרטיסיות" width="1152" height="864">
       </div>
-      <figcaption><span class="mono">איור 01</span><span>המכתב הפותח וכרטיסיות המילים</span></figcaption>
+      <figcaption><span class="mono">איור 01</span><span>הערכה הניידת: כל המשימה במזוודה אחת</span></figcaption>
       <div class="stamp" aria-hidden="true"><div>שדה בוקר<b>ערכה<br>ניידת</b>· 2026 ·</div></div>
     </figure>
     </div>
@@ -453,16 +455,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </div>
 
-    <div class="portfolio rv" id="portfolio">
-      <div style="position:relative;z-index:1">
-        <h3>הצצה לעולם שלנו</h3>
-        <p>עבודות עיצוב והפקה נבחרות.</p>
-      </div>
-      <div class="btns">
-        <a class="btn" href="https://roihamawi.wixsite.com/roei-kedem-portfolio" target="_blank" rel="noopener">תיק העבודות של רועי <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn" href="https://yael-swimmer.github.io/yael-portfolio/index.html" target="_blank" rel="noopener">תיק העבודות של יעל <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -472,7 +464,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="sec-head rv">
       <div class="sec-num">02 / סיפור המסגרת</div>
       <div>
-        <p class="big-quote">„בנגב ייבחן<br><span>העם בישראל</span>”</p>
+        <p class="big-quote">"בנגב ייבחן<br><span>העם בישראל</span>"</p>
         <p class="mono" style="color:var(--sand)">דוד בן-גוריון</p>
       </div>
     </div>
@@ -523,11 +515,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <article class="stage" id="s0">
           <figure class="figure rv">
             <div class="frame"><span class="crop"></span><img src="images/letter.jpg" alt="המכתב הפותח מבן-גוריון וכרטיסיות המילים סביבו" loading="lazy" width="1152" height="864"></div>
-            <figcaption><span class="mono">איור 02</span><span>„מכתב משדה בוקר” ו־30 כרטיסיות</span></figcaption>
+            <figcaption><span class="mono">איור 02</span><span>"מכתב משדה בוקר" ו־30 כרטיסיות</span></figcaption>
           </figure>
           <div class="rv">
             <div class="kicker"><span class="n word">פתיחה</span><span class="mono">מכתב במעטפה</span></div>
             <h3>מילה אחת לכל משתתף</h3>
+            <blockquote class="bg-quote"><q>הפסגות שאליהן טיפס המדע בימינו הן רק שלבים בסולם הניצב על הארץ, אך ראשו מגיע לשמיים.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
             <p>הקבוצה מקבלת מכתב ובו מסר מדוד בן-גוריון. לצד המכתב יש <strong>30 כרטיסיות</strong>, ועל כל אחת מהן מילה אחת. כל משתתף מקבל כרטיסייה אחת.</p>
             <p>במכתב משולבים ציטוטים שונים של בן-גוריון, והמשתתפים צריכים להבין שהמילה שקיבלו היא חלק מאחד הציטוטים. אחרי שיזהו זאת, עליהם למצוא את ארבעת חברי הקבוצה הנוספים שמחזיקים מילים מאותו ציטוט, ולחבר יחד את המשפט.</p>
             <div class="widget" id="cardsWidget">
@@ -551,6 +544,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <div class="rv">
             <div class="kicker"><span class="n">1</span><span class="mono">שלב 1<br>ספר מתכונים</span></div>
             <h3>ממים מלוחים למים מתוקים</h3>
+            <blockquote class="bg-quote"><q>אם ישראל תצליח להתפיל מי־הים – תביא ברכה גדולה לכל המין האנושי, והדבר לא ייבצר מהמדע הישראלי.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
             <p>השלב מבוסס על חזונו של בן-גוריון בנושא <strong>התפלת מים מלוחים</strong> והפיכתם למים מתוקים.</p>
             <p>הקבוצות מקבלות ספר מתכונים שבו חסרות כמויות המים, הסוכר והמלח. לצד המתכונים מופיעים נוסחאות ורמזים שעוזרים להשלים את הכמויות. פתרון החידה מוביל לשלושה מספרים, שמשמשים מפתח לחידה הבאה.</p>
             <div class="widget">
@@ -578,6 +572,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <div class="rv">
             <div class="kicker"><span class="n">2</span><span class="mono">שלב 2<br>שעון שמש</span></div>
             <h3>הפנס הוא השמש</h3>
+            <blockquote class="bg-quote"><q>על אנשי המדע והטכנולוגים לגלות המכשירים היעילים אשר יספגו, ולו מעט מן המעט, מאנרגיה אדירה זו ויפעילו אותה לצרכים הגדלים ומרובים של משקנו המסועף.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
             <p>אחרי שקיבלו שלושה מספרים, הקבוצות צריכות להבין שהם מייצגים <strong>שעות</strong>, ושלפניהן שעון שמש.</p>
             <p>לצורך המשימה הקבוצות מקבלות פנס ואלמנט שהודפס במדפסת תלת־ממד. הפנס משמש תחליף לשמש: המשתתפים מאירים בו וממקמים אותו בשעה המתאימה על פני המשטח. הצורה שמטיל הצל של האלמנט היא הרמז לחידה הבאה.</p>
             <div class="widget">
@@ -617,7 +612,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <div class="kicker"><span class="n">3</span><span class="mono">שלב 3<br>מבחנות צבעים</span></div>
             <h3>מה מורכב מכחול?</h3>
             <p>הצורה שהתקבלה בשלב הקודם היא <strong>מגן דוד</strong>. מכאן, הקבוצה צריכה להבין שעליה לאתר את המבחנות שהצבעים שבהן מורכבים מכחול: כחול, ירוק וסגול.</p>
-            <p>על כל אחת משלוש המבחנות מופיעה אות. איסוף שלוש המבחנות וחיבור האותיות מוביל למילה <strong>„חול”</strong>.</p>
+            <p>על כל אחת משלוש המבחנות מופיעה אות. איסוף שלוש המבחנות וחיבור האותיות מוביל למילה <strong>"חול"</strong>.</p>
             <div class="widget" id="mixWidget">
               <div class="wh"><span class="mono"><b>ערבוב צבעים</b></span><button class="btn-sm" type="button" id="mixBtn">ערבבו</button></div>
               <div class="mix">
@@ -631,7 +626,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
               <div class="row"><div class="k">רמז קודם</div><div class="v">מגן דוד ← הצבע הכחול</div></div>
               <div class="row"><div class="k">בערכה</div><div class="v">מעמד מבחנות צבעים · תוויות אותיות</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">תורת הצבע</span><span class="chip">ערבוב צבעים</span></div></div>
-              <div class="row output"><div class="k">התוצאה</div><div class="v">המילה „חול”</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">המילה "חול"</div></div>
             </div>
           </div>
         </article>
@@ -648,7 +643,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
                   </div>
                 </div>
               </div>
-              <figcaption><span class="mono">איור 06</span><span id="flipCap">לפני: „רמז: חול…?”</span></figcaption>
+              <figcaption><span class="mono">איור 06</span><span id="flipCap">לפני: "רמז: חול…?"</span></figcaption>
             </div>
             <button class="flip-btn" type="button" id="flipBtn" aria-pressed="false">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 7a6 6 0 0 1 11-1.5M16 13a6 6 0 0 1-11 1.5M15 2v4h-4M5 18v-4h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -658,14 +653,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <div class="rv">
             <div class="kicker"><span class="n">4</span><span class="mono">חידת סיום<br>חול</span></div>
             <h3>שעון חול בדמות מנהיג</h3>
-            <p>הקבוצות מקבלות <strong>דמות קטנה של דוד בן-גוריון</strong>. בעזרת הרמז „חול” מהחידה הקודמת, הן צריכות להבין שמדובר למעשה בשעון חול, ושעליהן להפוך את הדמות על ראשה.</p>
+            <blockquote class="bg-quote"><q>נמצאו מחצבי גבס, שיש ושחם, מרבצי חול־זכוכית מן המובחר, אבן ביטומן, קאוֹלין ועוד. אבל אין לומר עדיין כי נחשפו כל האוצרות הספונים בחיק המדבר הגדול ובמעבה אדמתו.</q><cite class="mono">דוד בן-גוריון</cite></blockquote>
+            <p>הקבוצות מקבלות <strong>דמות קטנה של דוד בן-גוריון</strong>. בעזרת הרמז "חול" מהחידה הקודמת, הן צריכות להבין שמדובר למעשה בשעון חול, ושעליהן להפוך את הדמות על ראשה.</p>
             <p>רק אחרי שהופכים את הדמות, נחשף המספר שמוביל לשלב האחרון במשימה.</p>
             <div class="final-banner">
               <span class="lock" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="4" y="9" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M7 9V6a3 3 0 0 1 6 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <span>„רק כשהמנהיג יעמוד על ראשו… את מידת הנעליים!” — המספר שמתחת לסוליות פותח את המנעול האחרון.</span>
+              <span>"רק כשהמנהיג יעמוד על ראשו… את מידת הנעליים!" — המספר שמתחת לסוליות פותח את המנעול האחרון.</span>
             </div>
             <div class="labsheet">
-              <div class="row"><div class="k">רמז קודם</div><div class="v">המילה „חול”</div></div>
+              <div class="row"><div class="k">רמז קודם</div><div class="v">המילה "חול"</div></div>
               <div class="row"><div class="k">בערכה</div><div class="v">דמות בן-גוריון (שעון חול) · מנעול קוד</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">מדידת זמן</span><span class="chip">חשיבה לטרלית</span></div></div>
               <div class="row output"><div class="k">התוצאה</div><div class="v">המספר לשלב האחרון ←</div></div>
@@ -687,7 +683,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="sec-num">04 / הצעת מחיר</div>
       <div>
         <h2>הצעת מחיר</h2>
-        <p>ערכת „חזון, מדע וחברת מופת”. ההיקף: 6 סטים זהים. בכל סט 6 ערכות קבוצתיות, ערכת פתיחה ותיבת סיום, ל־180 תלמידים בו־זמנית.</p>
+        <p>ערכת "חזון, מדע וחברת מופת". ההיקף: 6 סטים זהים. בכל סט 6 ערכות קבוצתיות, ערכת פתיחה ותיבת סיום, ל־180 תלמידים בו־זמנית.</p>
       </div>
     </div>
 
@@ -724,7 +720,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <li><b>40%</b> במסירה</li>
           </ul>
         </div>
-        <a class="btn pdf-btn" href="quote.pdf?v=4" download="הצעת-מחיר-האתגר-המדעי-של-בן-גוריון.pdf">
+        <a class="btn pdf-btn" href="quote.pdf?v=5" download="הצעת-מחיר-האתגר-המדעי-של-בן-גוריון.pdf">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2v10m0 0 4-4m-4 4L5 8M3 15h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           להורדת הצעת המחיר (PDF)
         </a>
@@ -930,7 +926,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     var on = !fl.classList.contains('flipped');
     fl.classList.toggle('flipped', on); fw.classList.toggle('flipped-state', on);
     fbtn.setAttribute('aria-pressed', on);
-    cap.textContent = on ? 'אחרי: המספר נחשף' : 'לפני: „רמז: חול…?”';
+    cap.textContent = on ? 'אחרי: המספר נחשף' : 'לפני: "רמז: חול…?"';
     lbl.textContent = on ? 'החזירו למקום' : 'הפכו את בן-גוריון';
   });
 })();
