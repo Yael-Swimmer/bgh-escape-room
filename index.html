@@ -195,7 +195,11 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.4vw,54px);lin
 
 /* sundial */
 .dial-wrap{display:grid;grid-template-columns:1fr;gap:10px}
-.dial-wrap svg{width:100%;height:auto;max-height:300px}
+.dial-wrap svg{width:100%;height:auto;max-height:320px;-webkit-user-select:none;user-select:none}
+.dial-wrap svg text{pointer-events:none}
+#starFill{transition:opacity .4s}
+.dial-status{color:var(--muted);transition:color .3s}
+.dial-status.hit{color:var(--rust);font-weight:600}
 .range{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;direction:ltr}
 .range input{flex:1;accent-color:var(--rust)}
 .range output{min-width:50px;text-align:center;border:1px solid var(--ink);padding:2px 6px;background:var(--card)}
@@ -359,7 +363,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </div>
       </article>
       <article class="person rv">
-        <div class="ph"><img src="images/roi.jpg" alt="רועי" loading="lazy"><span class="tag mono">R.</span></div>
+        <div class="ph"><img src="images/roi.jpg" alt="רועי" loading="lazy"><span class="tag mono">R.K</span></div>
         <div class="bd">
           <h3>רועי</h3>
           <span class="role mono">מעצב · מפיק</span>
@@ -398,7 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="sec-num">02 / סיפור המסגרת</div>
       <div>
         <p class="big-quote">„בנגב ייבחן<br><span>העם בישראל</span>”</p>
-        <p>התוכנית בנויה בשלבים, וסיפור המסגרת נשען על אמרתו של דוד בן-גוריון. כל חלק בערכה מוביל את הקבוצה לשלב הבא בסולם, עד להשלמת המשימה כולה.</p>
+        <p class="mono" style="color:var(--sand)">דוד בן-גוריון</p>
       </div>
     </div>
 
@@ -419,7 +423,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="sec-num">03 / מהלך המשחק</div>
       <div>
         <h2>צעד אחר צעד, במעלה הסולם</h2>
-        <p>כל שלב נפתח בפלט של השלב הקודם: מספר, צורה או מילה, ומסתיים במפתח לשלב הבא.</p>
+        <p>התוכנית תהיה בנויה בשלבים, כאשר סיפור המסגרת נשען על אמרתו של דוד בן גוריון. כל חלק בערכה יוביל את הקבוצה לשלב הבא בסולם, עד להשלמת המשימה כולה.</p>
       </div>
     </div>
 
@@ -453,7 +457,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <div class="labsheet">
               <div class="row"><div class="k">בערכה</div><div class="v">מכתב במעטפה · 30 כרטיסיות מילים</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">מורשת</span><span class="chip">שפה וחשיבה</span><span class="chip">שיתוף פעולה</span></div></div>
-              <div class="row output"><div class="k">פלט</div><div class="v">הכיתה מתחלקת לקבוצות</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">הכיתה מתחלקת לקבוצות</div></div>
             </div>
           </div>
         </article>
@@ -480,7 +484,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <div class="labsheet">
               <div class="row"><div class="k">בערכה</div><div class="v">ספר מתכונים · דף רמזים ונוסחאות</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">התפלת מים</span><span class="chip">תמיסות</span><span class="chip">חשיבה כמותית</span></div></div>
-              <div class="row output"><div class="k">פלט</div><div class="v">שלושה מספרים</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">שלושה מספרים</div></div>
             </div>
           </div>
         </article>
@@ -497,23 +501,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <p>אחרי שקיבלו שלושה מספרים, הקבוצות צריכות להבין שהם מייצגים <strong>שעות</strong>, ושלפניהן שעון שמש.</p>
             <p>לצורך המשימה הקבוצות מקבלות פנס ואלמנט שהודפס במדפסת תלת־ממד. הפנס משמש תחליף לשמש: המשתתפים מאירים בו וממקמים אותו בשעה המתאימה על פני המשטח. הצורה שמטיל הצל של האלמנט היא הרמז לחידה הבאה.</p>
             <div class="widget">
-              <div class="wh"><span class="mono"><b>סימולציה</b> · הזיזו את השמש</span></div>
+              <div class="wh"><span class="mono"><b>סימולציה</b> · הזיזו את השמש</span><span class="mono dial-status" id="dialStatus">רק שעה אחת יוצרת צורה</span></div>
               <div class="dial-wrap">
-                <svg viewBox="-170 -170 340 340" role="img" aria-label="שעון שמש: מקור אור נע סביב הלוח והצל זז בכיוון ההפוך">
+                <svg viewBox="-170 -170 340 340" role="img" aria-label="שעון שמש: אלמנט סריג תלת־ממדי במרכז. רק בשעה אחת הצל שלו יוצר מגן דוד">
+                  <defs><clipPath id="dialClip"><circle r="127"/></clipPath></defs>
                   <circle r="128" fill="#E2C99C" stroke="#16233A" stroke-width="1.2"/>
                   <circle r="108" fill="none" stroke="#16233A" stroke-width=".6" stroke-dasharray="2 4" opacity=".6"/>
                   <g id="ticks"></g>
-                  <g id="shadow" opacity=".38"><g transform="translate(44 0) scale(1.35 .9)"><path d="M0-26 22.5 13H-22.5ZM0 26-22.5-13H22.5Z" fill="#16233A"/></g></g>
-                  <g><path d="M0-22 19 11H-19ZM0 22-19-11H19Z" fill="#fff" stroke="#16233A" stroke-width="1.4" stroke-linejoin="round"/></g>
+                  <g clip-path="url(#dialClip)">
+                    <path id="starFill" fill="#16233A" opacity="0"/>
+                    <g id="shadowG" stroke="#16233A" stroke-width="3.2" stroke-linecap="round" opacity=".42"></g>
+                  </g>
+                  <ellipse rx="10" ry="4" fill="#16233A" opacity=".25"/>
+                  <g id="objG" stroke-linecap="round" stroke-linejoin="round"></g>
                   <g id="sun"><line id="beam" x1="0" y1="0" x2="0" y2="0" stroke="#C35A2B" stroke-width="1" stroke-dasharray="3 4"/><circle id="sunDot" r="11" fill="#C35A2B"/></g>
                 </svg>
-                <label class="range"><span>06:00</span><input type="range" id="hour" min="6" max="18" step="0.25" value="15" aria-label="שעה"><span>18:00</span><output id="hourOut">15:00</output></label>
+                <label class="range"><span>06:00</span><input type="range" id="hour" min="6" max="18" step="0.25" value="10" aria-label="שעה"><span>18:00</span><output id="hourOut">15:00</output></label>
               </div>
             </div>
             <div class="labsheet">
               <div class="row"><div class="k">בערכה</div><div class="v">משטח שעון שמש · פנס · אלמנט מודפס בתלת־ממד</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">אנרגיית שמש</span><span class="chip">אסטרונומיה</span><span class="chip">אופטיקה וצל</span></div></div>
-              <div class="row output"><div class="k">פלט</div><div class="v">צורה מוטלת בצל</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">צורה מוטלת בצל</div></div>
             </div>
           </div>
         </article>
@@ -539,10 +548,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
               <div class="word-out" aria-live="polite">חול</div>
             </div>
             <div class="labsheet">
-              <div class="row"><div class="k">קלט</div><div class="v">מגן דוד ← הצבע הכחול</div></div>
+              <div class="row"><div class="k">רמז קודם</div><div class="v">מגן דוד ← הצבע הכחול</div></div>
               <div class="row"><div class="k">בערכה</div><div class="v">מעמד מבחנות צבעים · תוויות אותיות</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">תורת הצבע</span><span class="chip">ערבוב צבעים</span></div></div>
-              <div class="row output"><div class="k">פלט</div><div class="v">המילה „חול”</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">המילה „חול”</div></div>
             </div>
           </div>
         </article>
@@ -576,10 +585,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
               <span>„רק כשהמנהיג יעמוד על ראשו… את מידת הנעליים!” — המספר שמתחת לסוליות פותח את המנעול האחרון.</span>
             </div>
             <div class="labsheet">
-              <div class="row"><div class="k">קלט</div><div class="v">המילה „חול”</div></div>
+              <div class="row"><div class="k">רמז קודם</div><div class="v">המילה „חול”</div></div>
               <div class="row"><div class="k">בערכה</div><div class="v">דמות בן-גוריון (שעון חול) · מנעול קוד</div></div>
               <div class="row"><div class="k">תחום</div><div class="v"><span class="chip">מדידת זמן</span><span class="chip">חשיבה לטרלית</span></div></div>
-              <div class="row output"><div class="k">פלט</div><div class="v">המספר לשלב האחרון ←</div></div>
+              <div class="row output"><div class="k">התוצאה</div><div class="v">המספר לשלב האחרון ←</div></div>
             </div>
           </div>
         </article>
@@ -681,14 +690,84 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     }
   }
   var hour = document.getElementById('hour'), out = document.getElementById('hourOut');
-  var sun = document.getElementById('sunDot'), beam = document.getElementById('beam'), shadow = document.getElementById('shadow');
+  var sun = document.getElementById('sunDot'), beam = document.getElementById('beam');
+  var shadowG = document.getElementById('shadowG'), objG = document.getElementById('objG');
+  var starFill = document.getElementById('starFill'), status = document.getElementById('dialStatus');
+
+  /* 3D-printed element: a wireframe icosahedron (like the one in the photo).
+     Seen along its 3-fold axis it shows a Star of David. The element is
+     tilted so that axis lines up with the light ray of ONE hour only:
+     only then does its shadow show the star. */
+  var TARGET = 15, C = 70, SIZE = 34, TILT = 0.28, i, j;
+  function elev(h){ return (14 + 56*Math.sin(Math.PI*(h-6)/12)) * Math.PI/180; }
+  function sunVec(h){ var a = ang(h), k = 1/Math.tan(elev(h)); return [Math.cos(a)*k, Math.sin(a)*k]; }
+  var L0 = sunVec(TARGET), PHI = (1+Math.sqrt(5))/2, V = [];
+  [1,-1].forEach(function(s1){ [1,-1].forEach(function(s2){
+    V.push([0,s1,s2*PHI]); V.push([s1,s2*PHI,0]); V.push([s2*PHI,0,s1]);
+  }); });
+  /* rotate so the face normal (PHI,0,2PHI+1) points straight up */
+  var n = [PHI,0,2*PHI+1], nl = Math.hypot(n[0],n[1],n[2]); n = n.map(function(v){return v/nl;});
+  var ax = [n[1],-n[0],0], al = Math.hypot(ax[0],ax[1]) || 1; ax = ax.map(function(v){return v/al;});
+  var th = Math.acos(n[2]), ct = Math.cos(th), st = Math.sin(th);
+  function rot(v){ /* Rodrigues */
+    var d = ax[0]*v[0]+ax[1]*v[1]+ax[2]*v[2];
+    var cr = [ax[1]*v[2]-ax[2]*v[1], ax[2]*v[0]-ax[0]*v[2], ax[0]*v[1]-ax[1]*v[0]];
+    return [0,1,2].map(function(q){ return v[q]*ct + cr[q]*st + ax[q]*d*(1-ct); });
+  }
+  var sc = SIZE/Math.hypot(1,PHI);
+  var R3 = V.map(function(v){ return rot(v).map(function(q){return q*sc;}); });
+  /* shear along the target light ray: shadow at TARGET = clean top view */
+  var P = R3.map(function(p){ return [p[0]+p[2]*L0[0], p[1]+p[2]*L0[1], C+p[2]]; });
+  var E = [];
+  for (i=0;i<12;i++) for (j=i+1;j<12;j++){
+    var dx=V[i][0]-V[j][0], dy=V[i][1]-V[j][1], dz=V[i][2]-V[j][2];
+    if (Math.abs(dx*dx+dy*dy+dz*dz-4) < 1e-6) E.push([i,j,1]);
+  }
+  /* a thin stem from the lowest node down to the board */
+  var low = 0; P.forEach(function(p,q){ if(p[2] < P[low][2]) low = q; });
+  P.push([P[low][0], P[low][1], 0]); E.push([low, 12, 2]);
+  /* the star = top face + bottom face, as they fall in the target shadow */
+  var byZ = R3.map(function(p,q){return q;}).sort(function(a,b){ return R3[b][2]-R3[a][2]; });
+  var top = byZ.slice(0,3), bot = byZ.slice(9,12);
+  function sp(q){ return [(R3[q][0]-C*L0[0]).toFixed(1), (R3[q][1]-C*L0[1]).toFixed(1)]; }
+  var starPath = 'M'+top.map(sp).join('L')+'Z M'+bot.map(sp).join('L')+'Z';
+  function shadowPt(p,L){ return [p[0]-p[2]*L[0], p[1]-p[2]*L[1]]; }
+  function viewPt(p){ return [p[0], p[1]-p[2]*TILT]; }
+  function line(g,a,b,attrs){
+    var l = document.createElementNS(ns,'line');
+    l.setAttribute('x1',a[0].toFixed(1)); l.setAttribute('y1',a[1].toFixed(1));
+    l.setAttribute('x2',b[0].toFixed(1)); l.setAttribute('y2',b[1].toFixed(1));
+    for (var k in attrs) l.setAttribute(k, attrs[k]); g.appendChild(l);
+  }
+  /* the element itself (drawn once, depth-sorted) */
+  E.slice().sort(function(a,b){ return (P[a[0]][2]+P[a[1]][2]) - (P[b[0]][2]+P[b[1]][2]); }).forEach(function(e){
+    var a = viewPt(P[e[0]]), b = viewPt(P[e[1]]);
+    line(objG,a,b,{stroke:'#16233A','stroke-width':e[2]===2?3:4.4});
+    line(objG,a,b,{stroke:'#FFFFFF','stroke-width':e[2]===2?1.4:2.6});
+  });
+  var base = document.querySelector('.dial-wrap ellipse');
+  base.setAttribute('cx', P[12][0].toFixed(1)); base.setAttribute('cy', P[12][1].toFixed(1));
+  P.slice(0,12).forEach(function(p){
+    var v = viewPt(p), c = document.createElementNS(ns,'circle');
+    c.setAttribute('cx',v[0].toFixed(1)); c.setAttribute('cy',v[1].toFixed(1)); c.setAttribute('r',2.6);
+    c.setAttribute('fill','#fff'); c.setAttribute('stroke','#16233A'); c.setAttribute('stroke-width','1');
+    objG.appendChild(c);
+  });
+
   function setHour(){
     var h = +hour.value, a = ang(h), R = 152;
     sun.setAttribute('cx', Math.cos(a)*R); sun.setAttribute('cy', Math.sin(a)*R);
     beam.setAttribute('x1', Math.cos(a)*R); beam.setAttribute('y1', Math.sin(a)*R);
-    var deg = a*180/Math.PI + 180;
-    var len = 0.8 + Math.abs(h-12)/6*0.55;
-    shadow.setAttribute('transform','rotate('+deg+') scale('+len+' 1)');
+    var L = sunVec(h);
+    shadowG.textContent = '';
+    E.forEach(function(e){ line(shadowG, shadowPt(P[e[0]],L), shadowPt(P[e[1]],L), {'stroke-width': e[2]===2?1.8:3.2}); });
+    var d = Math.abs(h-TARGET), hit = d < 0.13;
+    starFill.setAttribute('d', starPath);
+    starFill.setAttribute('opacity', hit ? .55 : 0);
+    starFill.setAttribute('fill', hit ? '#C35A2B' : '#16233A');
+    shadowG.setAttribute('opacity', hit ? .3 : .42);
+    status.textContent = hit ? '✡ התקבל מגן דוד' : 'רק שעה אחת יוצרת צורה';
+    status.classList.toggle('hit', hit);
     var hh = Math.floor(h), mm = Math.round((h-hh)*60);
     out.textContent = (hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm;
   }
