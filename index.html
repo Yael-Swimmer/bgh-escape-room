@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מעבדת החזון · חדר בריחה נייד</title>
+<title>האתגר המדעי של בן-גוריון · חדר בריחה נייד</title>
 <meta name="description" content="הצעה לקול הקורא של המכון למורשת בן-גוריון: חדר בריחה נייד בנושא חזון, מדע וחברת מופת.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,11 +60,11 @@ a{color:inherit}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--rust);margin-bottom:22px}
 .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
-h1{font-family:var(--serif);font-weight:900;font-size:clamp(48px,7.4vw,96px);line-height:.98;margin:0 0 22px;letter-spacing:-.01em}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(40px,5.4vw,74px);line-height:1.02;margin:0 0 22px;letter-spacing:-.01em}
 h1 .accent{color:var(--rust)}
-.lede{font-size:clamp(18px,1.7vw,21px);color:var(--ink-2);max-width:34ch;margin:0 0 32px}
-.epigraph{border-inline-start:3px solid var(--rust);padding:6px 18px 6px 0;margin:0 0 36px;max-width:38ch}
-.epigraph q{font-family:var(--serif);font-size:26px;font-weight:500;quotes:"„" "”"}
+.lede{font-size:clamp(17px,1.5vw,19px);color:var(--ink-2);max-width:46ch;margin:0 0 32px}
+.epigraph{border-inline-start:3px solid var(--rust);padding:6px 18px 6px 0;margin:0;max-width:44ch}
+.epigraph q{font-family:var(--serif);font-size:22px;line-height:1.45;font-weight:500;quotes:"„" "”"}
 .epigraph cite{display:block;font-style:normal;margin-top:6px;color:var(--muted)}
 .hero-stats{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stat{padding:14px 22px 14px 0;margin-inline-end:22px;border-inline-end:1px solid var(--line);min-width:96px}
@@ -119,6 +119,19 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.4vw,54px);lin
 .person .bd{padding:26px 26px 24px}
 .person h3{font-family:var(--serif);font-size:32px;margin:0;line-height:1.1}
 .person .role{color:var(--rust);margin:6px 0 16px;display:block}
+.bio{margin:0 0 12px;font-size:15.5px;line-height:1.7;color:var(--ink-2)}
+.plink{display:inline-flex;align-items:center;gap:8px;margin-top:4px;color:var(--rust);font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.plink:hover svg{transform:translateX(-3px)}.plink svg{transition:transform .2s}
+.btns{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px}
+.btns.center{justify-content:center}
+.flow-head{margin-top:56px;display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.flow-head h3{font-family:var(--serif);font-size:clamp(30px,3.4vw,42px);font-weight:700;margin:0;color:var(--paper)}
+.framework .hero-stats{border-color:rgba(242,235,221,.22)}
+.framework .stat{border-color:rgba(242,235,221,.22)}
+.framework .stat b{color:var(--sand)}
+.framework .stat span{color:rgba(242,235,221,.7)}
+.rung .dot.word{font-family:var(--sans);font-size:12.5px;font-weight:600}
+.stage .kicker .n.word{font-size:46px}
 .placeholder{border:1.5px dashed rgba(195,90,43,.55);background:rgba(195,90,43,.05);padding:14px 16px;color:var(--ink-2);font-size:15px;line-height:1.65}
 .placeholder .mono{display:block;color:var(--rust);margin-bottom:6px;font-size:11px}
 
@@ -146,7 +159,7 @@ h2{font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.4vw,54px);lin
 .framework .sec-num{color:var(--sand);border-color:var(--sand)}
 .big-quote,.sec-head p.big-quote{font-family:var(--serif);font-size:clamp(40px,6.4vw,86px);line-height:1.05;font-weight:700;margin:0 0 22px;color:var(--paper);max-width:none}
 .big-quote span{color:var(--sand)}
-.ladder-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:56px;position:relative}
+.ladder-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;position:relative}
 .ladder-flow::before{content:"";position:absolute;top:26px;right:26px;left:26px;height:1px;background:rgba(242,235,221,.3)}
 .rung{position:relative;padding-inline-end:16px;text-decoration:none;color:inherit}
 .rung .dot{width:52px;height:52px;border-radius:50%;border:1px solid rgba(242,235,221,.5);background:var(--ink);display:grid;place-items:center;font-family:var(--mono);font-size:14px;position:relative;z-index:1;transition:background .25s,border-color .25s}
@@ -350,9 +363,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <!-- ============ TOP BAR ============ -->
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="מעבדת החזון — לראש הדף">
+    <a class="brand" href="#top" aria-label="האתגר המדעי של בן-גוריון — לראש הדף">
       <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M9 2h8M10 2v8.5L3.6 21.2A2.5 2.5 0 0 0 5.8 25h14.4a2.5 2.5 0 0 0 2.2-3.8L16 10.5V2" stroke="#16233A" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 18h14l1.6 3.2a1.6 1.6 0 0 1-1.4 2.3H5.8a1.6 1.6 0 0 1-1.4-2.3Z" fill="#C35A2B"/></svg>
-      מעבדת החזון
+      האתגר המדעי
     </a>
     <nav aria-label="ניווט ראשי">
       <a href="#team">מי אנחנו</a>
@@ -372,18 +385,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow mono">הצעה · קול קורא · המכון למורשת בן-גוריון</span>
-      <h1>מעבדת<br><span class="accent">החזון</span></h1>
-      <p class="lede">חדר בריחה נייד לכיתות י׳, שבו מדע, נגב ומורשת נפגשים על שולחן אחד. חזון, מדע וחברת מופת, חידה אחר חידה.</p>
+      <h1>ברוכים הבאים<br>לאתגר המדעי<br><span class="accent">של בן-גוריון</span></h1>
+      <p class="lede">מסע בעקבות חזונו המדעי של דוד בן־גוריון, דרך חידות, ניסויים ואתגרים מעולם המדע. מהתפלת מי ים ועד לפריצות דרך טכנולוגיות – הזדמנות לגלות כיצד סקרנות, מחקר וחשיבה יצירתית יכולים לשנות מציאות ולעצב את עתיד המדינה.</p>
       <blockquote class="epigraph">
-        <q>בנגב ייבחן העם בישראל</q>
+        <q>הפסגות שאליהן טיפס המדע בימינו הן רק שלבים בסולם הניצב על הארץ, אך ראשו מגיע לשמיים.</q>
         <cite class="mono">דוד בן-גוריון</cite>
       </blockquote>
-      <div class="hero-stats">
-        <div class="stat"><b>30</b><span>משתתפים</span></div>
-        <div class="stat"><b>6</b><span>קבוצות</span></div>
-        <div class="stat"><b>4</b><span>שלבים בסולם</span></div>
-        <div class="stat"><b>1</b><span>ערכה ניידת</span></div>
-      </div>
     </div>
     <div class="hero-side">
     <div class="bgw" role="img" aria-label="דמות מאוירת של דוד בן-גוריון מנופפת לשלום">
@@ -410,7 +417,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="sec-num">01 / הצוות</div>
       <div>
         <h2>מי אנחנו</h2>
-        <p>שני מעצבים ומפיקים: מהרעיון והחידה הראשונה, דרך השפה החזותית ועד ערכה מוכנה ביד המדריך.</p>
+        <p>יוצרים ומעצבים, שאוהבים לקחת רעיון ולפתח אותו לכדי חוויה או תוצר שלם. מביאים איתנו ניסיון בפיתוח קונספטים, כתיבת תוכן ועיצוב, לצד עשייה מגוונת הכוללת חדרי בריחה, פרויקטים מיוחדים בפרינט והרבה סקרנות, השראה וחשיבה יצירתית.</p>
       </div>
     </div>
 
@@ -420,26 +427,29 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <div class="bd">
           <h3>רועי קדם</h3>
           <span class="role mono">מעצב · מפיק</span>
-          <div class="placeholder"><span class="mono">טקסט יתווסף</span>כאן ייכנס הטקסט על רועי: רקע, ניסיון ותחומי התמחות.</div>
+          <p class="bio">מעצב, עורך גרפי וכתב מגזין, בעל ניסיון בהובלת צוות ובפיתוח פרויקטים המשלבים חשיבה תוכנית, כתיבה ועיצוב. משלב בין יכולות עריכה ופיתוח רעיונות, משלב גיבוש הקונספט ועד לתוצר הסופי.</p>
+          <a class="plink" href="https://roihamawi.wixsite.com/roei-kedem-portfolio" target="_blank" rel="noopener">לתיק העבודות של רועי <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
       <article class="person rv">
-        <div class="ph"><img src="images/yael.jpg" alt="יעל" loading="lazy"><span class="tag mono">Y.S</span></div>
+        <div class="ph"><img src="images/yael.jpg" alt="יעל שוימר" loading="lazy"><span class="tag mono">Y.S</span></div>
         <div class="bd">
           <h3>יעל שוימר</h3>
           <span class="role mono">מעצבת · מפיקה</span>
-          <div class="placeholder"><span class="mono">טקסט יתווסף</span>כאן ייכנס הטקסט על יעל: רקע, ניסיון ותחומי התמחות.</div>
+          <p class="bio">מעצבת גרפית ומאיירת המתמחה בפיתוח קונספטים חזותיים, שפות גרפיות ומוצרים מעוצבים. יוצרת ומפתחת ליינים של גלויות, פוסטרים וכלים, תוך שילוב בין חשיבה רעיונית, איור ועיצוב.</p>
+          <p class="bio">בעלת ניסיון של למעלה מחמש שנים בעיצוב מדור 'פוקוס', הכולל תרגום של נושאים מורכבים לתוכן חזותי נגיש ומעניין באמצעות אינפוגרפיקה, המחשה ואמצעים גרפיים יצירתיים.</p>
+          <a class="plink" href="https://yael-swimmer.github.io/yael-portfolio/index.html" target="_blank" rel="noopener">לתיק העבודות של יעל <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
     </div>
 
     <div class="bring">
-      <h3 class="rv">מה אנחנו מביאים</h3>
+      <h3 class="rv">מה אנחנו מביאים לשולחן?</h3>
       <div class="bring-grid rv">
-        <div class="bring-item"><span class="mono">01</span><h4>עיצוב חוויה ומשחק</h4><p>חידות שנבנות זו על זו, קצב שמחזיק קבוצה שלמה, ופתרון אחד שמחבר את כולן.</p></div>
-        <div class="bring-item"><span class="mono">02</span><h4>שפה חזותית ומורשת</h4><p>עיצוב גרפי לכל רכיב בערכה: מכתבים, כרטיסיות, ספרונים ותוויות, בהשראת הנגב ושדה בוקר.</p></div>
-        <div class="bring-item"><span class="mono">03</span><h4>הפקה פיזית עמידה</h4><p>הדפסת תלת־ממד, עץ וחומרים שעומדים בשימוש חוזר, וארגזי נשיאה לכל ערכה.</p></div>
-        <div class="bring-item"><span class="mono">04</span><h4>מקצה לקצה</h4><p>מהקונספט ועד המסירה: מדריך מפעיל, פתרונות, נקודות לדיון והדרכת המדריכים.</p></div>
+        <div class="bring-item"><span class="mono">01</span><h4>חשיבה קונספטואלית</h4><p>אנחנו אוהבים להתחיל ברעיון. מגבשים קונספטים יצירתיים לחדרי בריחה, משחקים, פעילויות ופרויקטים מיוחדים, והופכים מחשבה ראשונית לחוויה מגובשת.</p></div>
+        <div class="bring-item"><span class="mono">02</span><h4>שפה ועיצוב</h4><p>מחברים בין רעיון לצורה. מביאים חשיבה עיצובית, יכולות גרפיות וניסיון ביצירת שפות חזותיות ותוצרים מעוצבים, בדיגיטל ובפרינט.</p></div>
+        <div class="bring-item"><span class="mono">03</span><h4>מילים ותוכן</h4><p>יודעים לספר סיפור, לנסח רעיון ולבנות תוכן. מכתיבת טקסטים ופיתוח מסרים ועד לחיבור בין מילים, דימויים וחוויה.</p></div>
+        <div class="bring-item"><span class="mono">04</span><h4>גמישות ושותפות לדרך</h4><p>מאמינים בעבודה משותפת, בשיח פתוח ובהקשבה. יודעים להתאים את עצמנו לאנשים, לרעיונות ולאתגרים שבדרך, ולמצוא יחד את הפתרון הנכון.</p></div>
       </div>
     </div>
 
@@ -448,10 +458,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <h3>הצצה לעולם שלנו</h3>
         <p>עבודות עיצוב והפקה נבחרות.</p>
       </div>
-      <!-- TODO: להחליף את ה-href בקישור לתיק העבודות -->
-      <a class="btn" href="#" target="_blank" rel="noopener">לתיק העבודות
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
+      <div class="btns">
+        <a class="btn" href="https://roihamawi.wixsite.com/roei-kedem-portfolio" target="_blank" rel="noopener">תיק העבודות של רועי <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="https://yael-swimmer.github.io/yael-portfolio/index.html" target="_blank" rel="noopener">תיק העבודות של יעל <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
@@ -467,12 +477,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </div>
 
+    <div class="flow-head rv">
+      <h3>שלבי המשחק</h3>
+      <div class="hero-stats">
+        <div class="stat"><b>30</b><span>משתתפים</span></div>
+        <div class="stat"><b>6</b><span>קבוצות</span></div>
+        <div class="stat"><b>4</b><span>שלבים בסולם</span></div>
+        <div class="stat"><b>1</b><span>ערכה ניידת</span></div>
+      </div>
+    </div>
     <div class="ladder-flow rv">
-      <a class="rung" href="#s0"><div class="dot">00</div><h4>מכתב במעטפה</h4><p>30 מילים, ציטוטים של בן-גוריון</p><span class="out mono">→ קבוצות</span></a>
-      <a class="rung" href="#s1"><div class="dot">01</div><h4>ספר מתכונים</h4><p>התפלה: ממים מלוחים למתוקים</p><span class="out mono">→ 3 מספרים</span></a>
-      <a class="rung" href="#s2"><div class="dot">02</div><h4>שעון שמש</h4><p>פנס, צל ואלמנט בתלת־ממד</p><span class="out mono">→ צורה</span></a>
-      <a class="rung" href="#s3"><div class="dot">03</div><h4>מבחנות צבעים</h4><p>מה מורכב מכחול?</p><span class="out mono">→ מילה</span></a>
-      <a class="rung" href="#s4"><div class="dot">04</div><h4>חידת סיום</h4><p>שעון החול של בן-גוריון</p><span class="out mono">→ המספר האחרון</span></a>
+      <a class="rung" href="#s0"><div class="dot word">פתיחה</div><h4>מכתב במעטפה</h4><p>30 מילים, ציטוטים של בן-גוריון</p><span class="out mono">→ קבוצות</span></a>
+      <a class="rung" href="#s1"><div class="dot">1</div><h4>ספר מתכונים</h4><p>התפלה: ממים מלוחים למתוקים</p><span class="out mono">→ 3 מספרים</span></a>
+      <a class="rung" href="#s2"><div class="dot">2</div><h4>שעון שמש</h4><p>פנס, צל ואלמנט בתלת־ממד</p><span class="out mono">→ צורה</span></a>
+      <a class="rung" href="#s3"><div class="dot">3</div><h4>מבחנות צבעים</h4><p>מה מורכב מכחול?</p><span class="out mono">→ מילה</span></a>
+      <a class="rung" href="#s4"><div class="dot">4</div><h4>חידת סיום</h4><p>שעון החול של בן-גוריון</p><span class="out mono">→ המספר האחרון</span></a>
     </div>
   </div>
 </section>
@@ -491,11 +510,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="stage-layout">
       <nav class="ladder" aria-label="התקדמות בשלבים">
         <span class="lbl">הסולם</span>
-        <a href="#s4" data-t="s4"><i></i><span>04</span></a>
-        <a href="#s3" data-t="s3"><i></i><span>03</span></a>
-        <a href="#s2" data-t="s2"><i></i><span>02</span></a>
-        <a href="#s1" data-t="s1"><i></i><span>01</span></a>
-        <a href="#s0" data-t="s0"><i></i><span>00</span></a>
+        <a href="#s4" data-t="s4"><i></i><span>4</span></a>
+        <a href="#s3" data-t="s3"><i></i><span>3</span></a>
+        <a href="#s2" data-t="s2"><i></i><span>2</span></a>
+        <a href="#s1" data-t="s1"><i></i><span>1</span></a>
+        <a href="#s0" data-t="s0"><i></i><span>פתיחה</span></a>
       </nav>
 
       <div class="stage-list">
@@ -507,7 +526,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <figcaption><span class="mono">איור 02</span><span>„מכתב משדה בוקר” ו־30 כרטיסיות</span></figcaption>
           </figure>
           <div class="rv">
-            <div class="kicker"><span class="n">00</span><span class="mono">פתיחה<br>מכתב במעטפה</span></div>
+            <div class="kicker"><span class="n word">פתיחה</span><span class="mono">מכתב במעטפה</span></div>
             <h3>מילה אחת לכל משתתף</h3>
             <p>הקבוצה מקבלת מכתב ובו מסר מדוד בן-גוריון. לצד המכתב יש <strong>30 כרטיסיות</strong>, ועל כל אחת מהן מילה אחת. כל משתתף מקבל כרטיסייה אחת.</p>
             <p>במכתב משולבים ציטוטים שונים של בן-גוריון, והמשתתפים צריכים להבין שהמילה שקיבלו היא חלק מאחד הציטוטים. אחרי שיזהו זאת, עליהם למצוא את ארבעת חברי הקבוצה הנוספים שמחזיקים מילים מאותו ציטוט, ולחבר יחד את המשפט.</p>
@@ -530,7 +549,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <figcaption><span class="mono">איור 03</span><span>ספר המתכונים ודף הרמזים והנוסחאות</span></figcaption>
           </figure>
           <div class="rv">
-            <div class="kicker"><span class="n">01</span><span class="mono">שלב 1<br>ספר מתכונים</span></div>
+            <div class="kicker"><span class="n">1</span><span class="mono">שלב 1<br>ספר מתכונים</span></div>
             <h3>ממים מלוחים למים מתוקים</h3>
             <p>השלב מבוסס על חזונו של בן-גוריון בנושא <strong>התפלת מים מלוחים</strong> והפיכתם למים מתוקים.</p>
             <p>הקבוצות מקבלות ספר מתכונים שבו חסרות כמויות המים, הסוכר והמלח. לצד המתכונים מופיעים נוסחאות ורמזים שעוזרים להשלים את הכמויות. פתרון החידה מוביל לשלושה מספרים, שמשמשים מפתח לחידה הבאה.</p>
@@ -557,7 +576,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <figcaption><span class="mono">איור 04</span><span>שעון השמש, הפנס והאלמנט המודפס</span></figcaption>
           </figure>
           <div class="rv">
-            <div class="kicker"><span class="n">02</span><span class="mono">שלב 2<br>שעון שמש</span></div>
+            <div class="kicker"><span class="n">2</span><span class="mono">שלב 2<br>שעון שמש</span></div>
             <h3>הפנס הוא השמש</h3>
             <p>אחרי שקיבלו שלושה מספרים, הקבוצות צריכות להבין שהם מייצגים <strong>שעות</strong>, ושלפניהן שעון שמש.</p>
             <p>לצורך המשימה הקבוצות מקבלות פנס ואלמנט שהודפס במדפסת תלת־ממד. הפנס משמש תחליף לשמש: המשתתפים מאירים בו וממקמים אותו בשעה המתאימה על פני המשטח. הצורה שמטיל הצל של האלמנט היא הרמז לחידה הבאה.</p>
@@ -595,7 +614,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <figcaption><span class="mono">איור 05</span><span>מבחנות הצבעים ותוויות האותיות</span></figcaption>
           </figure>
           <div class="rv">
-            <div class="kicker"><span class="n">03</span><span class="mono">שלב 3<br>מבחנות צבעים</span></div>
+            <div class="kicker"><span class="n">3</span><span class="mono">שלב 3<br>מבחנות צבעים</span></div>
             <h3>מה מורכב מכחול?</h3>
             <p>הצורה שהתקבלה בשלב הקודם היא <strong>מגן דוד</strong>. מכאן, הקבוצה צריכה להבין שעליה לאתר את המבחנות שהצבעים שבהן מורכבים מכחול: כחול, ירוק וסגול.</p>
             <p>על כל אחת משלוש המבחנות מופיעה אות. איסוף שלוש המבחנות וחיבור האותיות מוביל למילה <strong>„חול”</strong>.</p>
@@ -637,7 +656,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             </button>
           </div>
           <div class="rv">
-            <div class="kicker"><span class="n">04</span><span class="mono">חידת סיום<br>חול</span></div>
+            <div class="kicker"><span class="n">4</span><span class="mono">חידת סיום<br>חול</span></div>
             <h3>שעון חול בדמות מנהיג</h3>
             <p>הקבוצות מקבלות <strong>דמות קטנה של דוד בן-גוריון</strong>. בעזרת הרמז „חול” מהחידה הקודמת, הן צריכות להבין שמדובר למעשה בשעון חול, ושעליהן להפוך את הדמות על ראשה.</p>
             <p>רק אחרי שהופכים את הדמות, נחשף המספר שמוביל לשלב האחרון במשימה.</p>
@@ -705,7 +724,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
             <li><b>40%</b> במסירה</li>
           </ul>
         </div>
-        <a class="btn pdf-btn" href="quote.pdf?v=3" download="הצעת-מחיר-מעבדת-החזון.pdf">
+        <a class="btn pdf-btn" href="quote.pdf?v=4" download="הצעת-מחיר-האתגר-המדעי-של-בן-גוריון.pdf">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2v10m0 0 4-4m-4 4L5 8M3 15h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           להורדת הצעת המחיר (PDF)
         </a>
@@ -722,9 +741,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <span class="mono" style="color:var(--rust)">05 / סיכום</span>
     <p class="big-quote">חזון, מדע<br><span>וחברת מופת</span></p>
     <p>ערכה אחת, שולחן אחד וכיתה שלמה שעובדת יחד, מהמילה הראשונה ועד המנעול האחרון.</p>
-    <a class="btn" href="#" target="_blank" rel="noopener">לתיק העבודות שלנו
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
+    <div class="btns center">
+      <a class="btn" href="https://roihamawi.wixsite.com/roei-kedem-portfolio" target="_blank" rel="noopener">תיק העבודות של רועי <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn" href="https://yael-swimmer.github.io/yael-portfolio/index.html" target="_blank" rel="noopener">תיק העבודות של יעל <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15 9H3m5-5L3 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
 
     <div class="farewell">
       <div class="bgw bgw-static" role="img" aria-label="דמות מאוירת של דוד בן-גוריון מנופפת לשלום">
